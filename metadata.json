@@ -1,0 +1,8 @@
+{
+  "name": "BONEVIA — Pupuk Organik Kaya Kalsium-Fosfor",
+  "description": "Platform digital resmi BONEVIA: pupuk organik dari limbah tulang ayam kaya kalsium dan fosfor untuk pertanian berkelanjutan, lengkap dengan kalkulator dosis interaktif, panduan perawatan tanaman, Scan & Learn QR, komunitas BONEVIA Growers, dan pemesanan eceran maupun grosir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
